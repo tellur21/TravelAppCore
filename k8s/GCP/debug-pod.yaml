@@ -1,0 +1,11 @@
+# Create test pod yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug-tools
+  namespace: webapp
+spec:
+  containers:
+  - name: debug
+    image: mcr.microsoft.com/mssql-tools
+    command: ['sleep', '3600']
